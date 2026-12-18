@@ -1,117 +1,277 @@
 {
     "sessions": {
-        "LONDON": {
-            "name": "LONDON",
-            "timeRange": "2:00 AM - 7:00 AM CT",
+        "NY": {
+            "name": "NY",
+            "timeRange": "7:00 AM - 5:00 PM CT",
             "breaches": [
+                {
+                    "pair": "USDCAD",
+                    "type": "HIGH",
+                    "pips": 1.2004375457763672,
+                    "previousSession": "LONDON",
+                    "timestamp": "2026-12-18T08:13:00-06:00",
+                    "time": "08:13:00"
+                },
+                {
+                    "pair": "USDCAD",
+                    "type": "LOW",
+                    "pips": 11.99960708618164,
+                    "previousSession": "LONDON",
+                    "timestamp": "2026-12-18T10:37:00-06:00",
+                    "time": "10:37:00"
+                },
                 {
                     "pair": "EURCAD",
                     "type": "LOW",
-                    "pips": 11.199712753295898,
-                    "previousSession": "ASIA",
-                    "timestamp": "2026-12-18T02:01:00-06:00",
-                    "time": "02:01:00"
+                    "pips": 65.90008735656738,
+                    "previousSession": "LONDON",
+                    "timestamp": "2026-12-18T07:04:00-06:00",
+                    "time": "07:04:00"
+                },
+                {
+                    "pair": "GBPCAD",
+                    "type": "HIGH",
+                    "pips": 5.400180816650391,
+                    "previousSession": "LONDON",
+                    "timestamp": "2026-12-18T07:43:00-06:00",
+                    "time": "07:43:00"
                 },
                 {
                     "pair": "GBPCAD",
                     "type": "LOW",
-                    "pips": 6.200075149536133,
-                    "previousSession": "ASIA",
-                    "timestamp": "2026-12-18T02:01:00-06:00",
-                    "time": "02:01:00"
+                    "pips": 25.19965171813965,
+                    "previousSession": "LONDON",
+                    "timestamp": "2026-12-18T09:06:00-06:00",
+                    "time": "09:06:00"
+                },
+                {
+                    "pair": "CADCHF",
+                    "type": "HIGH",
+                    "pips": 17.299652099609375,
+                    "previousSession": "LONDON",
+                    "timestamp": "2026-12-18T07:01:00-06:00",
+                    "time": "07:01:00"
+                },
+                {
+                    "pair": "AUDCAD",
+                    "type": "LOW",
+                    "pips": 12.900233268737793,
+                    "previousSession": "LONDON",
+                    "timestamp": "2026-12-18T07:49:00-06:00",
+                    "time": "07:49:00"
                 },
                 {
                     "pair": "NZDCAD",
                     "type": "LOW",
-                    "pips": 5.6999921798706055,
-                    "previousSession": "ASIA",
-                    "timestamp": "2026-12-18T02:03:00-06:00",
-                    "time": "02:03:00"
+                    "pips": 1.9001960754394531,
+                    "previousSession": "LONDON",
+                    "timestamp": "2026-12-18T08:59:00-06:00",
+                    "time": "08:59:00"
                 },
                 {
                     "pair": "EURUSD",
                     "type": "LOW",
-                    "pips": 1.1491775512695312,
-                    "previousSession": "ASIA",
-                    "timestamp": "2026-12-18T02:03:00-06:00",
-                    "time": "02:03:00"
+                    "pips": 35.42661666870117,
+                    "previousSession": "LONDON",
+                    "timestamp": "2026-12-18T07:06:00-06:00",
+                    "time": "07:06:00"
+                },
+                {
+                    "pair": "USDJPY",
+                    "type": "HIGH",
+                    "pips": 2129.974365234375,
+                    "previousSession": "LONDON",
+                    "timestamp": "2026-12-18T07:34:00-06:00",
+                    "time": "07:34:00"
+                },
+                {
+                    "pair": "GBPUSD",
+                    "type": "HIGH",
+                    "pips": 6.231069564819336,
+                    "previousSession": "LONDON",
+                    "timestamp": "2026-12-18T07:13:00-06:00",
+                    "time": "07:13:00"
                 },
                 {
                     "pair": "GBPUSD",
                     "type": "LOW",
-                    "pips": 1.9609928131103516,
-                    "previousSession": "ASIA",
-                    "timestamp": "2026-12-18T02:03:00-06:00",
-                    "time": "02:03:00"
+                    "pips": 9.621381759643555,
+                    "previousSession": "LONDON",
+                    "timestamp": "2026-12-18T08:39:00-06:00",
+                    "time": "08:39:00"
+                },
+                {
+                    "pair": "USDCHF",
+                    "type": "HIGH",
+                    "pips": 19.199848175048828,
+                    "previousSession": "LONDON",
+                    "timestamp": "2026-12-18T07:34:00-06:00",
+                    "time": "07:34:00"
+                },
+                {
+                    "pair": "NZDUSD",
+                    "type": "HIGH",
+                    "pips": 5.7506561279296875,
+                    "previousSession": "LONDON",
+                    "timestamp": "2026-12-18T07:19:00-06:00",
+                    "time": "07:19:00"
+                },
+                {
+                    "pair": "NZDUSD",
+                    "type": "LOW",
+                    "pips": 9.723305702209473,
+                    "previousSession": "LONDON",
+                    "timestamp": "2026-12-18T08:21:00-06:00",
+                    "time": "08:21:00"
                 },
                 {
                     "pair": "EURNZD",
                     "type": "LOW",
-                    "pips": 4.200935363769531,
-                    "previousSession": "ASIA",
-                    "timestamp": "2026-12-18T02:06:00-06:00",
-                    "time": "02:06:00"
-                },
-                {
-                    "pair": "EURCHF",
-                    "type": "LOW",
-                    "pips": 2.0998716354370117,
-                    "previousSession": "ASIA",
-                    "timestamp": "2026-12-18T02:03:00-06:00",
-                    "time": "02:03:00"
+                    "pips": 70.79958915710449,
+                    "previousSession": "LONDON",
+                    "timestamp": "2026-12-18T07:01:00-06:00",
+                    "time": "07:01:00"
                 },
                 {
                     "pair": "EURAUD",
                     "type": "LOW",
-                    "pips": 8.400678634643555,
-                    "previousSession": "ASIA",
-                    "timestamp": "2026-12-18T02:01:00-06:00",
-                    "time": "02:01:00"
+                    "pips": 52.100419998168945,
+                    "previousSession": "LONDON",
+                    "timestamp": "2026-12-18T07:03:00-06:00",
+                    "time": "07:03:00"
+                },
+                {
+                    "pair": "EURGBP",
+                    "type": "LOW",
+                    "pips": 16.200542449951172,
+                    "previousSession": "LONDON",
+                    "timestamp": "2026-12-18T07:03:00-06:00",
+                    "time": "07:03:00"
+                },
+                {
+                    "pair": "GBPNZD",
+                    "type": "HIGH",
+                    "pips": 8.199214935302734,
+                    "previousSession": "LONDON",
+                    "timestamp": "2026-12-18T07:38:00-06:00",
+                    "time": "07:38:00"
+                },
+                {
+                    "pair": "GBPNZD",
+                    "type": "LOW",
+                    "pips": 26.80063247680664,
+                    "previousSession": "LONDON",
+                    "timestamp": "2026-12-18T10:01:00-06:00",
+                    "time": "10:01:00"
                 },
                 {
                     "pair": "GBPCHF",
-                    "type": "LOW",
-                    "pips": 2.3996829986572266,
-                    "previousSession": "ASIA",
-                    "timestamp": "2026-12-18T02:03:00-06:00",
-                    "time": "02:03:00"
+                    "type": "HIGH",
+                    "pips": 17.000436782836914,
+                    "previousSession": "LONDON",
+                    "timestamp": "2026-12-18T07:04:00-06:00",
+                    "time": "07:04:00"
+                },
+                {
+                    "pair": "GBPAUD",
+                    "type": "HIGH",
+                    "pips": 11.99960708618164,
+                    "previousSession": "LONDON",
+                    "timestamp": "2026-12-18T07:38:00-06:00",
+                    "time": "07:38:00"
                 },
                 {
                     "pair": "GBPAUD",
                     "type": "LOW",
-                    "pips": 10.100603103637695,
-                    "previousSession": "ASIA",
-                    "timestamp": "2026-12-18T02:00:00-06:00",
-                    "time": "02:00:00"
+                    "pips": 9.900331497192383,
+                    "previousSession": "LONDON",
+                    "timestamp": "2026-12-18T10:08:00-06:00",
+                    "time": "10:08:00"
+                },
+                {
+                    "pair": "NZDCHF",
+                    "type": "HIGH",
+                    "pips": 9.3001127243042,
+                    "previousSession": "LONDON",
+                    "timestamp": "2026-12-18T07:00:00-06:00",
+                    "time": "07:00:00"
                 },
                 {
                     "pair": "AUDCHF",
                     "type": "HIGH",
-                    "pips": 4.900097846984863,
-                    "previousSession": "ASIA",
-                    "timestamp": "2026-12-18T02:24:00-06:00",
-                    "time": "02:24:00"
+                    "pips": 9.400248527526855,
+                    "previousSession": "LONDON",
+                    "timestamp": "2026-12-18T07:05:00-06:00",
+                    "time": "07:05:00"
+                },
+                {
+                    "pair": "AUDUSD",
+                    "type": "HIGH",
+                    "pips": 1.25885009765625,
+                    "previousSession": "LONDON",
+                    "timestamp": "2026-12-18T10:51:00-06:00",
+                    "time": "10:51:00"
+                },
+                {
+                    "pair": "AUDUSD",
+                    "type": "LOW",
+                    "pips": 6.678104400634766,
+                    "previousSession": "LONDON",
+                    "timestamp": "2026-12-18T08:27:00-06:00",
+                    "time": "08:27:00"
+                },
+                {
+                    "pair": "CADJPY",
+                    "type": "HIGH",
+                    "pips": 3059.99755859375,
+                    "previousSession": "LONDON",
+                    "timestamp": "2026-12-18T07:19:00-06:00",
+                    "time": "07:19:00"
+                },
+                {
+                    "pair": "EURJPY",
+                    "type": "LOW",
+                    "pips": 1519.927978515625,
+                    "previousSession": "LONDON",
+                    "timestamp": "2026-12-18T08:11:00-06:00",
+                    "time": "08:11:00"
+                },
+                {
+                    "pair": "GBPJPY",
+                    "type": "HIGH",
+                    "pips": 2760.009765625,
+                    "previousSession": "LONDON",
+                    "timestamp": "2026-12-18T07:14:00-06:00",
+                    "time": "07:14:00"
+                },
+                {
+                    "pair": "CHFJPY",
+                    "type": "LOW",
+                    "pips": 1199.951171875,
+                    "previousSession": "LONDON",
+                    "timestamp": "2026-12-18T08:10:00-06:00",
+                    "time": "08:10:00"
                 },
                 {
                     "pair": "AUDJPY",
                     "type": "HIGH",
-                    "pips": 779.9530029296875,
-                    "previousSession": "ASIA",
-                    "timestamp": "2026-12-18T02:07:00-06:00",
-                    "time": "02:07:00"
+                    "pips": 2040.0238037109375,
+                    "previousSession": "LONDON",
+                    "timestamp": "2026-12-18T07:19:00-06:00",
+                    "time": "07:19:00"
                 }
             ]
         }
     },
-    "currentSession": "LONDON",
+    "currentSession": "NY",
     "correlations": {
-        "USD": 0.3758016061000401,
-        "EUR": 0.17271267012281127,
-        "GBP": 0.2645439188111311,
-        "CAD": 0.1599495687040799,
-        "CHF": 0.3830265129883865,
-        "AUD": 0.4113847927827669,
-        "NZD": 0.3725180618261099,
-        "JPY": 0.8120236469081791
+        "USD": 0.3638858986736603,
+        "EUR": 0.2613209998578225,
+        "GBP": 0.3754787965051707,
+        "CAD": 0.21120798159243417,
+        "CHF": 0.4148507194605194,
+        "AUD": 0.40686724385768624,
+        "NZD": 0.323295867195969,
+        "JPY": 0.6845710641551485
     }
 }
